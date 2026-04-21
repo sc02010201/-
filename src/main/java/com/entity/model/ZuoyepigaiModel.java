@@ -1,0 +1,270 @@
+package com.entity.model;
+
+import com.entity.ZuoyepigaiEntity;
+
+import com.baomidou.mybatisplus.annotations.TableName;
+import java.util.Date;
+import org.springframework.format.annotation.DateTimeFormat;
+
+import com.fasterxml.jackson.annotation.JsonFormat;
+import java.io.Serializable;
+ 
+
+/**
+ * 作业批改
+ * 接收传参的实体类  
+ *（实际开发中配合移动端接口开发手动去掉些没用的字段， 后端一般用entity就够用了） 
+ * 取自ModelAndView 的model名称
+ * @author 
+ * @email 
+ * @date 2025-02-28 18:01:45
+ */
+public class ZuoyepigaiModel  implements Serializable {
+	private static final long serialVersionUID = 1L;
+
+	 			
+	/**
+	 * 科目
+	 */
+	
+	private String kemu;
+		
+	/**
+	 * 图片
+	 */
+	
+	private String tupian;
+		
+	/**
+	 * 学号
+	 */
+	
+	private String xuehao;
+		
+	/**
+	 * 姓名
+	 */
+	
+	private String xingming;
+		
+	/**
+	 * 班级
+	 */
+	
+	private String banji;
+		
+	/**
+	 * 分数
+	 */
+	
+	private Integer fenshu;
+		
+	/**
+	 * 成绩
+	 */
+	
+	private String chengji;
+		
+	/**
+	 * 作业点评
+	 */
+	
+	private String zuoyedianping;
+		
+	/**
+	 * 批改时间
+	 */
+		
+	@JsonFormat(locale="zh", timezone="GMT+8", pattern="yyyy-MM-dd HH:mm:ss")
+	@DateTimeFormat 
+	private Date pigaishijian;
+		
+	/**
+	 * 工号
+	 */
+	
+	private String gonghao;
+		
+	/**
+	 * 教师姓名
+	 */
+	
+	private String jiaoshixingming;
+				
+	
+	/**
+	 * 设置：科目
+	 */
+	 
+	public void setKemu(String kemu) {
+		this.kemu = kemu;
+	}
+	
+	/**
+	 * 获取：科目
+	 */
+	public String getKemu() {
+		return kemu;
+	}
+				
+	
+	/**
+	 * 设置：图片
+	 */
+	 
+	public void setTupian(String tupian) {
+		this.tupian = tupian;
+	}
+	
+	/**
+	 * 获取：图片
+	 */
+	public String getTupian() {
+		return tupian;
+	}
+				
+	
+	/**
+	 * 设置：学号
+	 */
+	 
+	public void setXuehao(String xuehao) {
+		this.xuehao = xuehao;
+	}
+	
+	/**
+	 * 获取：学号
+	 */
+	public String getXuehao() {
+		return xuehao;
+	}
+				
+	
+	/**
+	 * 设置：姓名
+	 */
+	 
+	public void setXingming(String xingming) {
+		this.xingming = xingming;
+	}
+	
+	/**
+	 * 获取：姓名
+	 */
+	public String getXingming() {
+		return xingming;
+	}
+				
+	
+	/**
+	 * 设置：班级
+	 */
+	 
+	public void setBanji(String banji) {
+		this.banji = banji;
+	}
+	
+	/**
+	 * 获取：班级
+	 */
+	public String getBanji() {
+		return banji;
+	}
+				
+	
+	/**
+	 * 设置：分数
+	 */
+	 
+	public void setFenshu(Integer fenshu) {
+		this.fenshu = fenshu;
+	}
+	
+	/**
+	 * 获取：分数
+	 */
+	public Integer getFenshu() {
+		return fenshu;
+	}
+				
+	
+	/**
+	 * 设置：成绩
+	 */
+	 
+	public void setChengji(String chengji) {
+		this.chengji = chengji;
+	}
+	
+	/**
+	 * 获取：成绩
+	 */
+	public String getChengji() {
+		return chengji;
+	}
+				
+	
+	/**
+	 * 设置：作业点评
+	 */
+	 
+	public void setZuoyedianping(String zuoyedianping) {
+		this.zuoyedianping = zuoyedianping;
+	}
+	
+	/**
+	 * 获取：作业点评
+	 */
+	public String getZuoyedianping() {
+		return zuoyedianping;
+	}
+				
+	
+	/**
+	 * 设置：批改时间
+	 */
+	 
+	public void setPigaishijian(Date pigaishijian) {
+		this.pigaishijian = pigaishijian;
+	}
+	
+	/**
+	 * 获取：批改时间
+	 */
+	public Date getPigaishijian() {
+		return pigaishijian;
+	}
+				
+	
+	/**
+	 * 设置：工号
+	 */
+	 
+	public void setGonghao(String gonghao) {
+		this.gonghao = gonghao;
+	}
+	
+	/**
+	 * 获取：工号
+	 */
+	public String getGonghao() {
+		return gonghao;
+	}
+				
+	
+	/**
+	 * 设置：教师姓名
+	 */
+	 
+	public void setJiaoshixingming(String jiaoshixingming) {
+		this.jiaoshixingming = jiaoshixingming;
+	}
+	
+	/**
+	 * 获取：教师姓名
+	 */
+	public String getJiaoshixingming() {
+		return jiaoshixingming;
+	}
+			
+}
